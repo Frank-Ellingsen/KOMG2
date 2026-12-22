@@ -1,6 +1,15 @@
 # 🏛️ KOSTRA AI Enterprise Suite — Kristiansand Kommune
 ### Beslutningsstøtte, Økonomistyring, Månedsavslutning & Framsikt-Integrasjon
 
+[![Live demo](https://img.shields.io/badge/Live_demo-Open_app-0284c7?style=for-the-badge)](https://frank-ellingsen.github.io/KOMG2/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-data__frank-0f1f2e?style=for-the-badge)](https://frank-ellingsen.github.io/datafrank.github.io/)
+
+[![KOSTRA AI Workbench: click to open the live demo](docs/portfolio-preview.png)](https://frank-ellingsen.github.io/KOMG2/)
+
+**At a glance:** Budget vs actual → variance explanation → year-end forecast → what needs action, in one monthly control workflow.
+
+<sub>Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/) by Frank Ellingsen, Financial & Project Controller.</sub>
+
 > **Utviklet for:** Rådgiver økonomistyring, enhetsledere, kommunalsjefer og økonomidirektøren i Kristiansand kommune.  
 > **Formål:** Transformere kommunal økonomistyring fra reaktiv historiefortelling til proaktiv, prediktiv og juridisk forankret virksomhetsstyring.
 
