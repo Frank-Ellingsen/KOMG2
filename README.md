@@ -10,7 +10,9 @@
 
 <sub>Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/) by Frank Ellingsen, Financial & Project Controller.</sub>
 
-> **Utviklet for:** Rådgiver økonomistyring, enhetsledere, kommunalsjefer og økonomidirektøren i Kristiansand kommune.  
+> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by Kristiansand kommune. Figures are for demonstration only.
+
+> **Målgruppe:** Rådgiver økonomistyring, enhetsledere, kommunalsjefer og økonomidirektøren i Kristiansand kommune.  
 > **Formål:** Transformere kommunal økonomistyring fra reaktiv historiefortelling til proaktiv, prediktiv og juridisk forankret virksomhetsstyring.
 
 ---
